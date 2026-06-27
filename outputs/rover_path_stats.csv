@@ -1,0 +1,4 @@
+cluster_rank,area_km2,path_length_km,ice_crossings,safety_score,priority,straight_km
+1,144.701,50.05,1,100.0,HIGH,9.32
+2,67.14,50.05,1,100.0,HIGH,9.25
+3,29.734,50.05,1,100.0,MEDIUM,7.68
